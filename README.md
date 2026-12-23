@@ -3,7 +3,7 @@
 From a few words to chord progressions, MIDI, an accompaniment MP3, and a Suno prompt — on screen or through conversation with Claude Code / Codex.
 
 - **Emocute Studio Pro** — place chords by scale degree, audition reharmonizations, edit notes in a piano roll, and export MIDI, an accompaniment MP3, and a Suno prompt. Runs without AI. Mac / Windows, Python 3.10+.
-- **Emocute Studio (main)** — set a song's direction by talking to Claude Code or Codex in a terminal.
+- **Emocute Studio Baton** (formerly Emocute Studio) — set a song's direction by talking to Claude Code or Codex in a terminal.
 
 Not using Suno? Pro hides the Suno fields and works as a MIDI chord tool for your DAW.
 
